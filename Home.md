@@ -10,10 +10,17 @@ Aprediendo a leer una tarjeta RIFD                 (2h)
 + instalación libreria
 + conceptos básicos 
 + lectura UID y tipo de tarjeta
+https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UIDytipo.ino
 
-Aprediendo a escribir una tarjeta RIFD             (2h)
+leer/escribir una tarjeta                          (2h)
++ lectura bytes UID
+https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UID-bytes.ino
++ conceptos de memoria y hardware 
++ lectura: añadir accesos usando UID
+https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UID-accesos.ino 
 
 Aprediendo otras funciones de una tarjeta RIFD     (2h)
++ 
 
 Aprediendo a abrir una puerta con una tarjeta RIFD (2h)
 
