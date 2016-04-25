@@ -7,6 +7,9 @@ Vamos a aprender a como leer y escribir tarjetas y tags RFID tipo MIFARE, usualm
 #Cronograma 
 
 Aprediendo a leer una tarjeta RIFD                 (2h)
++ instalación libreria
++ conceptos básicos 
++ lectura UID y tipo de tarjeta
 
 Aprediendo a escribir una tarjeta RIFD             (2h)
 
