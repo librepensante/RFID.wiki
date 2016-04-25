@@ -6,25 +6,27 @@ Vamos a aprender a como leer y escribir tarjetas y tags RFID tipo MIFARE, usualm
 
 #Cronograma 
 
-Aprediendo a leer una tarjeta RIFD                 (2h)
+(2h) Introducción RIFD+arduino                
 + instalación libreria
 + conceptos básicos 
 + lectura UID y tipo de tarjeta
 https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UIDytipo.ino
 
-leer/escribir una tarjeta                          (2h)
-+ lectura bytes UID
+(2h) leer y usar datos (UID)                         
++ lectura: bytes UID
 https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UID-bytes.ino
 + conceptos de memoria y hardware 
 + lectura: añadir accesos usando UID
 https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UID-accesos.ino 
 
-Aprediendo otras funciones de una tarjeta RIFD     (2h)
-+ 
+(2h) Escribiendo datos en un tarjeta RIFD
++ conceptos de memoria y hardware 
++ Escritura: escribiendo datos en bloques
+https://github.com/librepensante/RFID/blob/master/rfid-2-escribiendo.ino
 
-Aprediendo a abrir una puerta con una tarjeta RIFD (2h)
+(2h) Aprediendo a abrir una puerta con una tarjeta RIFD
 
-Laboratorio interfaces                             (3h x 4semanas)
+(3h x 4semanas) Laboratorio interfaces                            
 
 
 
