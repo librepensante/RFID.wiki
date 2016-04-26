@@ -40,8 +40,8 @@ Se prototipará el sistema de RFID que se usará en el colaboratorio en el uso y
 Door unlock 
 http://www.himix.lt/arduino/arduino-and-rfid-reader-mfrc522-for-door-unlock/ 
 
-Master-slave 
-https://www.youtube.com/watch?v=oGZizClfRug                          
+Master-slave
+https://github.com/TasmanianDevilYouTube/Arduino/blob/master/RFID_master_slave_cards/RFID_master_slave_cards.ino                         
 
 
 
