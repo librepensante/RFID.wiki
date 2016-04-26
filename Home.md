@@ -34,6 +34,7 @@ https://github.com/librepensante/RFID/blob/master/rfid-3-escribiendo-datos-incre
 https://github.com/librepensante/RFID/blob/master/rfid-3-escribiendo-datos-decremento.ino 
 
 (3h x 4semanas) Laboratorio interfaces
+
 Se prototipará el sistema de RFID que se usará en el colaboratorio en el uso y accesos interno y externo.                             
 
 
