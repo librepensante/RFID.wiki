@@ -35,7 +35,13 @@ https://github.com/librepensante/RFID/blob/master/rfid-3-escribiendo-datos-decre
 
 (3h x 4semanas) Laboratorio interfaces
 
-Se prototipará el sistema de RFID que se usará en el colaboratorio en el uso y accesos interno y externo.                             
+Se prototipará el sistema de RFID que se usará en el colaboratorio en el uso y accesos interno y externo.  
+
+Door unlock 
+http://www.himix.lt/arduino/arduino-and-rfid-reader-mfrc522-for-door-unlock/ 
+
+Master-slave 
+https://www.youtube.com/watch?v=oGZizClfRug                          
 
 
 
