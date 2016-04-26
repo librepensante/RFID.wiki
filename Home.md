@@ -12,10 +12,10 @@ Vamos a aprender a como leer y escribir tarjetas y tags RFID tipo MIFARE, usualm
 + lectura UID y tipo de tarjeta
 https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UIDytipo.ino
 
-(2h) leer y usar datos (UID)                         
+(2h) leer y usar datos (UID)    
++ conceptos de memoria y hardware                      
 + lectura: bytes UID
 https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UID-bytes.ino
-+ conceptos de memoria y hardware 
 + lectura: añadir accesos usando UID
 https://github.com/librepensante/RFID/blob/master/rfid-1-leyendo-UID-accesos.ino 
 
