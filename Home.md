@@ -26,9 +26,15 @@ https://github.com/librepensante/RFID/blob/master/rfid-2-escribiendo.ino
 + Lectura: datos por bloque y sector
 https://github.com/librepensante/RFID/blob/master/rfid-2-leyendo-datos-bloques.ino
 
-(2h) Aprediendo a abrir una puerta con una tarjeta RIFD
+(2h) Incremento y Decremento de datos 
++ conceptos de memoria y hardware
++ Incremento de datos
+https://github.com/librepensante/RFID/blob/master/rfid-3-escribiendo-datos-incremento.ino
++ Decremento de datos 
+https://github.com/librepensante/RFID/blob/master/rfid-3-escribiendo-datos-decremento.ino 
 
-(3h x 4semanas) Laboratorio interfaces                            
+(3h x 4semanas) Laboratorio interfaces
+Se prototipará el sistema de RFID que se usará en el colaboratorio en el uso y accesos interno y externo.                             
 
 
 
