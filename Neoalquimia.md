@@ -10,8 +10,7 @@ Se plantea una serie de actividades de laboratorio (cocina) donde las personas q
 
 (2h) Protector solar
 
-(2h) Astringente
-
 (2h) Protector de labios
 
 (2h) Gel antibacterial
+
