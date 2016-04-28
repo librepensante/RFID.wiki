@@ -4,6 +4,8 @@ Se plantea una serie de actividades de laboratorio (cocina) donde las personas q
 
 (2h) Pomadas de caléndula
 
+La actividad se basa en extraer de plantas y flores (en este caso flores de caléndula) esencias medicinales útiles para la salud personal, para luego ser transformadas en pomadas para uso cotidiano. 
+
 (2h) Desodorante
 
 (2h) Jabón de baño
