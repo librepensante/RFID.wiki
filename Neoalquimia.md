@@ -8,7 +8,7 @@ La actividad se basa en extraer de plantas y flores (en este caso flores de cal�
 
 (2h) Desodorante
 
-Por medio de una mezcla de diferentes productos naturales se produce un desodorante natural que puede ser usado a diario. 
+Por medio de una mezcla de diferentes productos naturales se produce un desodorante natural. Se explica las propiedades que tiene el desodorante natural, como que mantiene la piel limpia, la libera de malos olores, controla la sudoración y es más cuidadoso con la piel. Además, se explica la función que cumple cada ingrediente en la elaboración del desodorante, las propiedades naturales y usos cotidianos.
 
 (2h) Jabón de baño
 
@@ -16,7 +16,8 @@ Por medio de una mezcla de diferentes productos naturales se produce un desodora
 
 (2h) Protector solar
 
-Usando aceites esenciales y otros materiales naturales se preparará un producto para la protección solar.   
+Usando aceites esenciales y otros materiales naturales se preparará un producto para la protección solar.  
+
 
 ------------------------------------------------
 
