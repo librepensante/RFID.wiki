@@ -13,6 +13,7 @@ Por medio de una mezcla de diferentes productos naturales se produce un desodora
 (2h) Jabón de baño
 
 
+
 (2h) Protector solar
 
 Usando aceites esenciales y otros materiales naturales se preparará un producto para la protección solar.   
