@@ -8,9 +8,16 @@ La actividad se basa en extraer de plantas y flores (en este caso flores de cal�
 
 (2h) Desodorante
 
+Por medio de una mezcla de diferentes productos naturales se produce un desodorante natural que puede ser usado a diario. 
+
 (2h) Jabón de baño
 
+
 (2h) Protector solar
+
+Usando aceites esenciales y otros materiales naturales se preparará un producto para la protección solar.   
+
+------------------------------------------------
 
 (2h) Protector de labios
 
