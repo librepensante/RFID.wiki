@@ -18,8 +18,9 @@ Por medio de una mezcla de diferentes productos naturales se produce un desodora
 
 Usando aceites esenciales y otros materiales naturales se preparará un producto para la protección solar.  
 
+(3h x 4semanas) Semillero de neoalquimia
 
-------------------------------------------------
+Este será un espacio de experimentación con procesos químicos para el desarrollo de productos naturales. 
 
 (2h) Protector de labios
 
